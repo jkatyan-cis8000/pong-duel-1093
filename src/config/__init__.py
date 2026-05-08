@@ -1,0 +1,19 @@
+from .settings import (
+    SCREEN_WIDTH,
+    SCREEN_HEIGHT,
+    PADDLE_WIDTH,
+    PADDLE_HEIGHT,
+    BALL_RADIUS,
+    WINNING_SCORE,
+    PADDLE_SPEED,
+)
+
+__all__ = [
+    "SCREEN_WIDTH",
+    "SCREEN_HEIGHT",
+    "PADDLE_WIDTH",
+    "PADDLE_HEIGHT",
+    "BALL_RADIUS",
+    "WINNING_SCORE",
+    "PADDLE_SPEED",
+]
